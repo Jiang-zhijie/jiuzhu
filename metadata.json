@@ -1,0 +1,8 @@
+{
+  "name": "温暖家园 - 全栈 AI 流浪动物收养中心",
+  "description": "基于 React 与 Gemini 3.0 的现代化全栈领养平台。集成智能匹配、透明财务公示与完整后台管理系统。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
